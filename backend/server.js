@@ -16,7 +16,7 @@ const resumeRoutes = require("./routes/resumeRoutes");
 const learningRoutes = require("./routes/learningRoutes");
 const insightsRoutes = require("./routes/insightsRoutes");
 const notificationsRoutes = require("./routes/notificationsRoutes");
-const PORT = 5000;
+const PORT = process.env.PORT;
 
 /*
   MIDDLEWARE
